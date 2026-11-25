@@ -5,8 +5,6 @@ Saves to data/raw/:
   player_games.csv  one row per player per game (box score)
   player_info.csv   date of birth + position for players on our 10 teams
 
-Run on your laptop (NBA.com sometimes blocks cloud servers):
-    python scripts/01_fetch_nba.py
 """
 import time
 
