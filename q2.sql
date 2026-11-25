@@ -1,0 +1,8 @@
+-- Q2: Consistent scorers
+-- For every player who played at least 10 games, averaged more points than
+-- the league-wide average points per stat line, and had a standard deviation
+-- of points under 5, report their name, games played, average points and
+-- standard deviation of points. Order from lowest standard deviation.
+--
+-- Required feature covered: subquery (league average)
+-- Tables: Player, StatLine
