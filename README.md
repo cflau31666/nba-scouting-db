@@ -9,13 +9,7 @@ NBA front offices make roster decisions from two kinds of information: hard
 numbers (how a player actually performs game to game) and scouting opinions
 (what scouts see and report). This project brings both into one relational
 database so a team can ask questions like:
-
-- **Who are the most reliable 3-point shooters?** Not just the highest
-  percentage, but players who keep it up over real volume.
-- **Who scores consistently?** Players who score above the league average
-  with little game-to-game variation, not just a few big nights.
-- **Who are we overlooking?** Players our scouts haven't reported on yet.
-
+ // 
 We built it for CSC343 (Introduction to Databases) at the University of
 Toronto, where the goal was to take a domain from an English description all
 the way to a working database: an ER model, a relational schema with
