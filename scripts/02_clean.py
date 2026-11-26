@@ -23,12 +23,13 @@ COLS = {
     "team":     ["team_id", "name", "city", "arena_id"],
     "coach":    ["coach_id", "name", "years_experience", "team_id"],
     "player":   ["player_id", "name", "dob", "position", "team_id"],
-    "game":     ["game_id", "game_date", "home_team_id", "away_team_id",
-                 "home_score", "away_score"],
+    "game":     ["game_id", "game_date", "arena_id", "home_team_id",
+                 "away_team_id", "home_score", "away_score"],
     "statline": ["player_id", "game_id", "minutes", "points", "rebounds",
                  "assists", "three_made", "three_attempted"],
 }
 notes = []  # what we changed, printed at the end (use these in the presentation)
+# Summary of all the data cleaned 
 
 
 def save(name, df):
@@ -73,6 +74,7 @@ if team["team_id"].isna().any():
 team["team_id"] = team["team_id"].astype(int)
 team["name"] = team["team_name"]
 save("team", team)
+id_to_arena = dict(zip(team["team_id"], team["arena_id"]))   # team -> its home arena
 
 # ------------------------------------------------------------------ 4. coach
 # Also from the manual file; numbered 1, 2, 3, ...
@@ -107,10 +109,15 @@ game = pd.DataFrame({
 })
 notes.append("Split MATCHUP into home and away teams (one Game row per game).")
 
-# Domain rule: a team can't host two games on the same date.
-clash = game.duplicated(["home_team_id", "game_date"])
+# Assumption: every game is played at the home team's arena (the data has no
+# venue column, so neutral-site games are recorded at the home team's arena).
+game["arena_id"] = game["home_team_id"].map(id_to_arena)
+notes.append("Game arena = home team's arena (no venue data; neutral sites treated as home).")
+
+# Domain rule: no two games at the same arena on the same date.
+clash = game.duplicated(["arena_id", "game_date"])
 if clash.any():
-    notes.append(f"Dropped {clash.sum()} games where a team hosted twice on one date.")
+    notes.append(f"Dropped {clash.sum()} games that clashed on arena + date.")
     game = game[~clash]
 save("game", game)
 
