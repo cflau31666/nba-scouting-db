@@ -7,6 +7,10 @@
 --   2. Every team has exactly one head coach. Coach.team_id is UNIQUE, so a
 --      team has at most one coach, but enforcing "at least one" would need a
 --      circular foreign key between Team and Coach.
+--   3. Every player who participated in a game must have a stat
+--      line for that game. The schema cannot independently
+--      determine whether a player participated if their stat
+--      line is missing.
 --
 --
 -- Did not enforce:
@@ -19,6 +23,9 @@
 
 -- Assumptions:
 --   1. Players and coaches do not change teams; the data covers one season. (2025-2026)
+--   2. All games in our dataset are played at the home team's
+--      designated arena. No neutral-venue games are included,
+--      although the schema supports them.
 
 drop schema if exists NBALeague cascade;
 create schema NBALeague;
@@ -104,7 +111,7 @@ CREATE TABLE StatLine (
     --                         assists, three_made, three_attempted
     player_id INTEGER,
     game_id INTEGER,
-    minutes FLOAT NOT NULL CHECK (minutes >= 0),
+    minutes FLOAT NOT NULL CHECK (minutes > 0),
     points INTEGER NOT NULL CHECK (points >= 0),
     rebounds INTEGER NOT NULL CHECK (rebounds >= 0),
     assists INTEGER NOT NULL CHECK (assists >= 0),
