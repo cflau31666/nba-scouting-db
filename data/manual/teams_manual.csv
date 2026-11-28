@@ -1,11 +1,11 @@
 abbreviation,team_name,city,arena_name,arena_city,arena_capacity,coach_name,coach_years_experience
-TOR,Raptors,Toronto,,,,,
-BOS,Celtics,Boston,,,,,
-NYK,Knicks,New York,,,,,
-LAL,Lakers,Los Angeles,,,,,
-GSW,Warriors,San Francisco,,,,,
-MIA,Heat,Miami,,,,,
-DEN,Nuggets,Denver,,,,,
-OKC,Thunder,Oklahoma City,,,,,
-CHA,Hornets,Charlotte,,,,,
-PHI,76ers,Philadelphia,,,,,
+TOR,Raptors,Toronto,Scotiabank Arena,Toronto,19800,Darko Rajakovic,3
+BOS,Celtics,Boston,TD Garden,Boston,18624,Joe Mazzulla,4
+NYK,Knicks,New York,Madison Square Garden,New York,19812,Mike Brown,12
+LAL,Lakers,Los Angeles,Crypto.com Arena,Los Angeles,18997,JJ Redick,2
+GSW,Warriors,San Francisco,Chase Center,San Francisco,18064,Steve Kerr,12
+MIA,Heat,Miami,Kaseya Center,Miami,19600,Erik Spoelstra,18
+DEN,Nuggets,Denver,Ball Arena,Denver,19520,David Adelman,2
+OKC,Thunder,Oklahoma City,Paycom Center,Oklahoma City,18203,Mark Daigneault,6
+CHA,Hornets,Charlotte,Spectrum Center,Charlotte,19077,Charles Lee,2
+PHI,76ers,Philadelphia,Xfinity Mobile Arena,Philadelphia,20007,Nick Nurse,8

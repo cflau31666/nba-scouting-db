@@ -111,7 +111,7 @@ CREATE TABLE StatLine (
     --                         assists, three_made, three_attempted
     player_id INTEGER,
     game_id INTEGER,
-    minutes FLOAT NOT NULL CHECK (minutes > 0),
+    minutes INTEGER NOT NULL CHECK (minutes > 0),
     points INTEGER NOT NULL CHECK (points >= 0),
     rebounds INTEGER NOT NULL CHECK (rebounds >= 0),
     assists INTEGER NOT NULL CHECK (assists >= 0),
