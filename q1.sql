@@ -1,3 +1,17 @@
+-- Q1: Best 3-point shooters
+-- Find all players who attempted at least 50 three-point shots
+-- and made more than 40% of their attempts. Report each player's
+-- name, team, total three-pointers made, total three-point
+-- attempts, and shooting percentage.
+-- Order by shooting percentage from highest to lowest.
 
-set search_path to NBALeague;
+SET search_path TO NBALeague;
 
+SELECT Player.name AS name, Team.name AS team, SUM(three_made) AS TotalThreePointersMade,
+SUM(three_attempted) AS TotalThreePointAttempts, ROUND(((100.0 * SUM(three_made)) / NULLIF(SUM(three_attempted), 0)), 2) AS ShootingPercentage
+FROM Player
+JOIN Team ON Player.team_id = Team.team_id
+JOIN StatLine ON Player.player_id = StatLine.player_id
+GROUP BY Player.player_id, Team.name
+HAVING SUM(three_attempted) >= 50 AND (100.0 * SUM(three_made)) / NULLIF(SUM(three_attempted), 0) > 40
+ORDER BY ShootingPercentage DESC;
