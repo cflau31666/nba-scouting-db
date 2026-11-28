@@ -1,0 +1,401 @@
+report_id,scout_id,player_id,report_date,rating,notes
+1,6,1642851,2026-02-09,4,Reliable spot-up shooter
+2,4,1642276,2026-01-03,3,Needs to improve shooting
+3,2,1630625,2026-03-14,1,Needs to improve shooting
+4,8,1641790,2026-02-09,2,Needs to improve shooting
+5,5,1630214,2025-10-22,1,Limited offensive role
+6,5,1642260,2025-11-30,1,Limited offensive role
+7,12,1630192,2026-02-24,1,"Defensive specialist, little scoring"
+8,3,1631213,2026-01-10,1,Limited offensive role
+9,15,1642261,2026-03-13,1,"Defensive specialist, little scoring"
+10,2,1641775,2026-02-21,1,Needs to improve shooting
+11,9,203952,2025-11-18,6,Reliable spot-up shooter
+12,7,1630534,2025-10-21,1,"Defensive specialist, little scoring"
+13,12,1641717,2026-02-21,3,"Defensive specialist, little scoring"
+14,14,1641723,2026-01-14,1,"Defensive specialist, little scoring"
+15,6,202331,2025-11-13,4,"Good effort, inconsistent finishing"
+16,1,1630625,2026-01-21,1,Needs to improve shooting
+17,12,1641775,2026-02-24,1,Limited offensive role
+18,11,1642935,2026-02-27,1,Limited offensive role
+19,8,1631133,2025-10-30,1,"Defensive specialist, little scoring"
+20,4,1641816,2025-12-28,1,"Defensive specialist, little scoring"
+21,11,1642935,2026-03-16,1,"Defensive specialist, little scoring"
+22,2,202685,2025-12-06,3,Limited offensive role
+23,7,1629013,2025-12-29,3,Needs to improve shooting
+24,5,1631124,2025-12-19,1,"Defensive specialist, little scoring"
+25,9,1630540,2026-01-13,4,Reliable spot-up shooter
+26,12,1629216,2025-12-13,1,Needs to improve shooting
+27,9,1631211,2026-01-02,2,"Defensive specialist, little scoring"
+28,1,1642502,2025-12-02,1,Needs to improve shooting
+29,10,1642347,2026-03-18,3,Needs to improve shooting
+30,1,1629656,2026-03-14,2,Needs to improve shooting
+31,5,1641780,2025-11-03,1,Limited offensive role
+32,15,1631133,2025-12-28,2,Limited offensive role
+33,12,1628969,2025-11-23,5,Reliable spot-up shooter
+34,11,203952,2026-02-14,5,Reliable spot-up shooter
+35,1,1642272,2026-02-05,2,Limited offensive role
+36,14,203083,2025-11-29,3,Limited offensive role
+37,7,1642845,2026-01-26,4,Solid rotation player
+38,14,1641747,2026-02-11,1,Limited offensive role
+39,13,1629029,2025-10-24,10,Efficient from all three levels
+40,3,1641816,2025-10-31,1,Needs to improve shooting
+41,10,1628379,2026-02-16,1,Limited offensive role
+42,13,202331,2026-01-24,5,Solid rotation player
+43,5,1630567,2025-12-27,7,Efficient from all three levels
+44,15,1630178,2026-01-01,8,Go-to option late in games
+45,14,1641794,2025-12-15,1,Needs to improve shooting
+46,10,1631323,2025-10-28,1,Needs to improve shooting
+47,5,1630182,2025-12-18,1,"Defensive specialist, little scoring"
+48,13,1642964,2026-03-10,1,Limited offensive role
+49,10,1641737,2025-11-05,2,Needs to improve shooting
+50,3,200768,2026-02-01,1,Limited offensive role
+51,14,1630198,2025-12-14,3,"Defensive specialist, little scoring"
+52,2,1641723,2025-12-15,1,"Defensive specialist, little scoring"
+53,4,1642367,2026-02-18,1,"Defensive specialist, little scoring"
+54,2,1628970,2026-02-04,4,Solid rotation player
+55,9,1642910,2026-02-22,1,"Defensive specialist, little scoring"
+56,2,1628392,2026-03-20,1,Needs to improve shooting
+57,4,1630639,2026-03-05,2,Limited offensive role
+58,11,1642382,2025-12-28,1,Needs to improve shooting
+59,14,1630202,2026-02-03,3,"Defensive specialist, little scoring"
+60,6,1642867,2026-01-07,3,Limited offensive role
+61,15,202696,2025-12-25,2,Needs to improve shooting
+62,15,1642959,2025-11-19,1,"Defensive specialist, little scoring"
+63,11,1628971,2025-12-24,1,"Defensive specialist, little scoring"
+64,3,1642347,2026-03-04,2,Limited offensive role
+65,9,1628379,2026-02-08,1,"Defensive specialist, little scoring"
+66,8,202710,2025-11-14,7,"Elite scorer, can create his own shot"
+67,4,1631230,2025-11-09,3,Needs to improve shooting
+68,10,1628969,2026-01-31,5,"Good effort, inconsistent finishing"
+69,2,201143,2026-01-22,2,Limited offensive role
+70,10,1631212,2026-02-19,5,Reliable spot-up shooter
+71,4,1642935,2026-03-14,1,Limited offensive role
+72,13,1630544,2026-02-10,2,"Defensive specialist, little scoring"
+73,13,1641790,2026-01-31,4,Reliable spot-up shooter
+74,12,202696,2026-02-03,2,Needs to improve shooting
+75,13,1630193,2026-03-18,4,Reliable spot-up shooter
+76,15,1631230,2026-03-08,3,Needs to improve shooting
+77,5,1641764,2026-02-23,4,Solid rotation player
+78,13,1642260,2025-12-13,2,Needs to improve shooting
+79,10,203954,2025-10-30,8,Efficient from all three levels
+80,6,1631133,2025-11-25,1,Needs to improve shooting
+81,5,1627742,2025-12-29,8,Go-to option late in games
+82,8,202331,2026-01-04,4,Solid rotation player
+83,15,1630193,2025-11-28,4,"Good effort, inconsistent finishing"
+84,13,1628467,2026-01-18,1,"Defensive specialist, little scoring"
+85,13,1629652,2026-03-19,2,"Defensive specialist, little scoring"
+86,15,1641790,2026-02-11,2,Needs to improve shooting
+87,7,202696,2026-01-31,2,Needs to improve shooting
+88,7,1642419,2026-01-01,2,Limited offensive role
+89,2,1641750,2026-01-12,2,Needs to improve shooting
+90,8,1627750,2026-03-11,6,"Good effort, inconsistent finishing"
+91,11,1642367,2026-03-05,1,Needs to improve shooting
+92,15,203486,2026-02-20,1,Needs to improve shooting
+93,10,1642260,2026-02-13,1,"Defensive specialist, little scoring"
+94,1,1630639,2026-01-24,1,Needs to improve shooting
+95,7,1642867,2026-02-21,2,Needs to improve shooting
+96,14,1641723,2026-03-10,1,Needs to improve shooting
+97,11,202696,2026-01-25,2,Needs to improve shooting
+98,11,1642382,2025-11-07,3,Needs to improve shooting
+99,15,1629656,2025-11-04,4,"Good effort, inconsistent finishing"
+100,8,1642954,2026-03-05,1,"Defensive specialist, little scoring"
+101,11,1642352,2025-12-08,1,Limited offensive role
+102,2,1631172,2026-02-12,1,Needs to improve shooting
+103,4,202066,2025-11-06,1,"Defensive specialist, little scoring"
+104,15,1641794,2026-02-17,1,Needs to improve shooting
+105,8,1628969,2025-12-23,6,"Good effort, inconsistent finishing"
+106,2,1642857,2025-10-25,1,"Defensive specialist, little scoring"
+107,15,1642876,2026-01-28,1,"Defensive specialist, little scoring"
+108,1,1642862,2026-01-19,1,Needs to improve shooting
+109,3,1629646,2025-12-14,1,Limited offensive role
+110,11,203110,2026-02-05,2,Limited offensive role
+111,11,1626166,2026-02-08,2,"Defensive specialist, little scoring"
+112,15,1630573,2026-02-11,2,Needs to improve shooting
+113,14,1642278,2025-12-06,1,"Defensive specialist, little scoring"
+114,15,1628970,2026-03-02,6,Reliable spot-up shooter
+115,14,1642917,2026-01-20,1,Needs to improve shooting
+116,5,1642382,2025-10-27,3,Limited offensive role
+117,12,1626192,2026-02-14,1,Needs to improve shooting
+118,11,1641755,2025-11-10,1,Limited offensive role
+119,1,1627741,2026-02-16,5,Solid rotation player
+120,15,1642867,2025-12-09,1,"Defensive specialist, little scoring"
+121,3,1631133,2026-02-19,1,Needs to improve shooting
+122,12,1629028,2025-10-24,3,Needs to improve shooting
+123,9,1643024,2025-12-01,1,Needs to improve shooting
+124,15,1628969,2026-03-10,4,Reliable spot-up shooter
+125,8,201143,2025-11-14,3,Limited offensive role
+126,2,1642502,2025-12-01,1,"Defensive specialist, little scoring"
+127,14,1641755,2026-01-10,1,Limited offensive role
+128,1,1631212,2026-01-15,5,Solid rotation player
+129,3,203110,2026-03-14,2,"Defensive specialist, little scoring"
+130,7,1631248,2025-11-01,1,Limited offensive role
+131,14,1630639,2026-02-11,1,Limited offensive role
+132,10,1642419,2026-02-26,1,Limited offensive role
+133,4,1626192,2025-10-30,1,Limited offensive role
+134,1,1641755,2026-03-01,1,"Defensive specialist, little scoring"
+135,11,1630214,2026-01-22,1,"Defensive specialist, little scoring"
+136,4,1630573,2026-03-14,3,Needs to improve shooting
+137,10,1630214,2026-03-12,1,"Defensive specialist, little scoring"
+138,15,1641747,2025-11-28,2,Limited offensive role
+139,14,1628969,2026-02-01,4,Solid rotation player
+140,4,202066,2026-01-03,1,"Defensive specialist, little scoring"
+141,10,202696,2026-02-02,2,Limited offensive role
+142,10,1642935,2025-11-30,1,Needs to improve shooting
+143,12,203083,2026-02-07,2,Limited offensive role
+144,2,1630631,2026-02-02,3,"Defensive specialist, little scoring"
+145,11,1629661,2025-10-29,3,Limited offensive role
+146,7,1626145,2026-01-16,1,"Defensive specialist, little scoring"
+147,2,1629632,2026-01-28,4,Solid rotation player
+148,8,1642348,2025-10-21,2,Needs to improve shooting
+149,9,1642461,2026-02-17,1,Limited offensive role
+150,14,1630572,2026-01-29,4,"Good effort, inconsistent finishing"
+151,13,1642348,2025-12-15,3,"Defensive specialist, little scoring"
+152,1,1642884,2025-11-12,1,Limited offensive role
+153,15,1628379,2026-03-19,3,Needs to improve shooting
+154,15,1627824,2026-03-12,1,Limited offensive role
+155,14,1642845,2025-11-19,5,Solid rotation player
+156,9,1642857,2026-03-09,1,"Defensive specialist, little scoring"
+157,11,1630611,2026-01-29,3,"Defensive specialist, little scoring"
+158,15,1630178,2025-12-21,8,Efficient from all three levels
+159,10,1641775,2025-12-29,2,Limited offensive role
+160,4,1628970,2026-03-11,4,Solid rotation player
+161,10,202331,2025-12-01,3,Limited offensive role
+162,3,1630534,2026-03-16,1,Limited offensive role
+163,8,200768,2026-03-13,1,Needs to improve shooting
+164,12,1642845,2025-11-10,5,Solid rotation player
+165,13,1642917,2025-10-29,1,"Defensive specialist, little scoring"
+166,12,1630631,2025-12-13,3,Needs to improve shooting
+167,1,1629001,2026-01-16,3,Limited offensive role
+168,12,1630574,2026-03-13,1,"Defensive specialist, little scoring"
+169,3,1628467,2025-11-22,1,Limited offensive role
+170,1,1631119,2025-10-21,1,Limited offensive role
+171,15,1642964,2025-10-24,1,Limited offensive role
+172,9,1641810,2026-03-05,1,Needs to improve shooting
+173,15,1630559,2025-12-30,6,Reliable spot-up shooter
+174,14,200768,2025-11-27,1,Limited offensive role
+175,5,1630572,2026-03-08,2,Needs to improve shooting
+176,13,1631211,2025-10-25,2,Needs to improve shooting
+177,8,1629618,2026-03-05,2,"Defensive specialist, little scoring"
+178,3,1629026,2025-11-17,1,"Defensive specialist, little scoring"
+179,7,203903,2026-01-21,1,Limited offensive role
+180,13,1631110,2026-02-09,1,"Defensive specialist, little scoring"
+181,1,203954,2026-02-17,8,Efficient from all three levels
+182,1,1628969,2026-01-03,5,"Good effort, inconsistent finishing"
+183,4,1631110,2025-11-30,1,Limited offensive role
+184,15,1630559,2026-01-28,8,"Elite scorer, can create his own shot"
+185,3,1642461,2025-11-04,1,"Defensive specialist, little scoring"
+186,15,1626166,2025-11-02,1,Needs to improve shooting
+187,6,1631222,2026-02-28,2,"Defensive specialist, little scoring"
+188,10,1631217,2025-10-22,2,Limited offensive role
+189,9,1629012,2025-12-05,4,Reliable spot-up shooter
+190,1,1630639,2026-01-01,1,Needs to improve shooting
+191,9,1641809,2026-02-01,1,Needs to improve shooting
+192,12,1629618,2025-12-07,3,Needs to improve shooting
+193,5,1630202,2025-11-26,5,Reliable spot-up shooter
+194,14,1627742,2026-02-07,6,Reliable spot-up shooter
+195,14,1630541,2026-03-12,4,Solid rotation player
+196,13,1627759,2025-10-26,9,"Elite scorer, can create his own shot"
+197,4,1627759,2026-02-04,8,Efficient from all three levels
+198,2,203110,2026-02-05,2,Limited offensive role
+199,5,1642261,2026-03-13,1,Needs to improve shooting
+200,13,1630611,2026-03-03,4,"Good effort, inconsistent finishing"
+201,9,202685,2026-01-06,1,Needs to improve shooting
+202,12,1630541,2025-12-04,4,Reliable spot-up shooter
+203,2,1643024,2026-03-11,1,Needs to improve shooting
+204,14,1642864,2026-03-13,2,Needs to improve shooting
+205,9,1629028,2025-12-23,2,Limited offensive role
+206,7,203932,2025-10-28,7,"Elite scorer, can create his own shot"
+207,7,1629684,2025-12-09,2,"Defensive specialist, little scoring"
+208,11,1631211,2025-10-26,1,Needs to improve shooting
+209,15,1631166,2026-01-27,1,Needs to improve shooting
+210,2,1631230,2026-02-01,3,"Defensive specialist, little scoring"
+211,13,203552,2025-12-26,3,Needs to improve shooting
+212,14,1631230,2026-01-31,3,Needs to improve shooting
+213,12,1631166,2026-02-20,2,Needs to improve shooting
+214,10,1629618,2026-01-26,3,Limited offensive role
+215,6,1630534,2026-03-08,1,Needs to improve shooting
+216,9,1642359,2026-03-13,1,Needs to improve shooting
+217,4,1631323,2025-12-31,1,"Defensive specialist, little scoring"
+218,13,1630228,2026-02-16,4,"Good effort, inconsistent finishing"
+219,6,1628971,2025-11-19,3,"Defensive specialist, little scoring"
+220,14,1630611,2026-01-22,4,Solid rotation player
+221,12,1628467,2025-12-14,1,Needs to improve shooting
+222,2,1626166,2025-11-12,1,"Defensive specialist, little scoring"
+223,12,1629637,2026-02-06,1,Needs to improve shooting
+224,8,1642348,2025-11-24,1,Limited offensive role
+225,11,1642935,2025-10-29,1,Needs to improve shooting
+226,6,1630631,2025-11-29,2,"Defensive specialist, little scoring"
+227,12,1628379,2026-01-13,3,Needs to improve shooting
+228,3,1630544,2025-11-05,1,Limited offensive role
+229,2,203903,2025-12-24,1,"Defensive specialist, little scoring"
+230,2,1642502,2025-11-02,1,"Defensive specialist, little scoring"
+231,5,1642959,2025-10-24,1,Needs to improve shooting
+232,2,203935,2026-01-11,4,"Good effort, inconsistent finishing"
+233,15,1629652,2026-01-23,2,Limited offensive role
+234,15,1631248,2025-12-20,1,Limited offensive role
+235,9,1630534,2026-03-04,1,Needs to improve shooting
+236,4,1641737,2025-12-08,1,Limited offensive role
+237,2,1643024,2026-01-30,1,"Defensive specialist, little scoring"
+238,1,1629028,2025-11-13,3,Limited offensive role
+239,1,2544,2025-11-23,5,Reliable spot-up shooter
+240,9,1631110,2026-01-20,1,Limited offensive role
+241,11,1629029,2026-02-14,9,"Elite scorer, can create his own shot"
+242,9,1629013,2025-11-13,4,Solid rotation player
+243,6,202331,2025-10-23,4,Reliable spot-up shooter
+244,15,1631119,2025-11-29,2,Limited offensive role
+245,3,1630572,2026-03-19,3,"Defensive specialist, little scoring"
+246,10,1628969,2025-12-26,5,"Good effort, inconsistent finishing"
+247,1,1630311,2025-12-20,3,"Defensive specialist, little scoring"
+248,8,1629639,2025-11-05,8,Go-to option late in games
+249,7,1642876,2025-12-29,1,Needs to improve shooting
+250,2,203952,2025-11-02,4,Reliable spot-up shooter
+251,2,1642876,2026-03-18,1,Needs to improve shooting
+252,3,1629637,2026-03-08,3,"Defensive specialist, little scoring"
+253,6,1631169,2026-03-06,1,Limited offensive role
+254,7,203486,2026-01-11,1,Limited offensive role
+255,10,1629014,2026-01-29,5,Solid rotation player
+256,2,1629628,2026-01-01,6,Reliable spot-up shooter
+257,12,1631230,2025-11-20,2,"Defensive specialist, little scoring"
+258,7,1630311,2025-11-12,3,Limited offensive role
+259,2,1641764,2025-12-28,3,Needs to improve shooting
+260,7,1631124,2026-03-18,1,Needs to improve shooting
+261,15,1641810,2025-12-27,1,"Defensive specialist, little scoring"
+262,5,1629661,2026-03-11,1,"Defensive specialist, little scoring"
+263,11,1641796,2025-10-30,4,"Good effort, inconsistent finishing"
+264,4,1631170,2026-01-03,6,Solid rotation player
+265,2,1641810,2025-12-06,1,Limited offensive role
+266,13,1631223,2026-01-18,4,Solid rotation player
+267,13,204001,2026-02-15,4,"Good effort, inconsistent finishing"
+268,6,1628971,2026-02-20,3,Limited offensive role
+269,3,1641809,2025-12-16,1,"Defensive specialist, little scoring"
+270,3,1642867,2026-02-27,2,Needs to improve shooting
+271,10,201939,2026-01-28,7,Efficient from all three levels
+272,9,1641717,2025-10-25,3,Needs to improve shooting
+273,3,1642272,2025-11-30,2,Needs to improve shooting
+274,14,203552,2026-03-17,1,Limited offensive role
+275,9,1642352,2026-01-04,2,Limited offensive role
+276,14,1628970,2025-11-30,5,Solid rotation player
+277,10,204001,2025-11-08,5,Reliable spot-up shooter
+278,1,1631169,2026-03-19,1,Needs to improve shooting
+279,1,1631119,2026-01-13,3,Limited offensive role
+280,8,1642918,2026-02-04,1,Needs to improve shooting
+281,5,1629012,2026-03-08,4,"Good effort, inconsistent finishing"
+282,7,1626181,2026-01-24,8,Efficient from all three levels
+283,9,1629656,2025-10-26,4,Solid rotation player
+284,15,202710,2026-01-03,5,Solid rotation player
+285,14,1628971,2025-11-01,2,Limited offensive role
+286,4,1642354,2026-01-25,1,Limited offensive role
+287,4,1630192,2025-11-11,2,Needs to improve shooting
+288,6,201143,2026-02-12,1,"Defensive specialist, little scoring"
+289,13,1629618,2025-12-30,2,Needs to improve shooting
+290,11,1626181,2025-11-12,6,Solid rotation player
+291,10,1642461,2025-11-14,1,Limited offensive role
+292,10,201939,2025-10-24,7,"Elite scorer, can create his own shot"
+293,4,202710,2025-12-10,6,"Good effort, inconsistent finishing"
+294,1,1642348,2025-11-16,1,Limited offensive role
+295,12,1642382,2025-12-14,1,"Defensive specialist, little scoring"
+296,3,1630699,2025-11-17,3,Needs to improve shooting
+297,10,1642876,2025-12-07,1,Limited offensive role
+298,12,1642366,2026-02-25,1,Needs to improve shooting
+299,13,1630193,2026-03-10,6,"Good effort, inconsistent finishing"
+300,3,1630193,2026-03-02,6,Reliable spot-up shooter
+301,6,203083,2026-02-07,2,Needs to improve shooting
+302,12,1630228,2025-10-23,3,"Defensive specialist, little scoring"
+303,12,1642502,2025-10-27,1,Needs to improve shooting
+304,1,1629652,2026-03-19,3,Needs to improve shooting
+305,9,1628401,2025-10-29,4,"Good effort, inconsistent finishing"
+306,13,1627750,2025-11-01,6,Reliable spot-up shooter
+307,9,1642266,2026-03-20,3,Needs to improve shooting
+308,4,1630202,2026-02-19,4,"Good effort, inconsistent finishing"
+309,6,1629060,2025-12-08,2,Needs to improve shooting
+310,5,1630182,2025-12-31,1,Needs to improve shooting
+311,2,203935,2025-11-20,3,Needs to improve shooting
+312,1,1642272,2026-01-21,2,Limited offensive role
+313,12,1630696,2026-02-01,2,Limited offensive role
+314,1,1630611,2026-01-11,3,Needs to improve shooting
+315,15,1630202,2025-11-03,3,"Defensive specialist, little scoring"
+316,2,203954,2026-01-31,9,Efficient from all three levels
+317,7,1631213,2026-02-15,1,"Defensive specialist, little scoring"
+318,1,202066,2025-12-30,1,Needs to improve shooting
+319,5,1642261,2025-12-08,1,Limited offensive role
+320,13,1629652,2026-03-16,2,"Defensive specialist, little scoring"
+321,3,1642876,2026-03-05,1,Needs to improve shooting
+322,4,1631096,2025-12-20,5,Reliable spot-up shooter
+323,13,1641816,2025-11-30,1,"Defensive specialist, little scoring"
+324,7,1643018,2025-11-28,1,"Defensive specialist, little scoring"
+325,9,1642876,2026-01-26,1,Limited offensive role
+326,6,1641750,2026-02-24,1,Limited offensive role
+327,1,1630573,2026-02-18,2,Limited offensive role
+328,5,1643018,2025-12-17,2,"Defensive specialist, little scoring"
+329,6,1630228,2026-01-29,4,Solid rotation player
+330,10,203083,2026-03-06,3,Needs to improve shooting
+331,2,1630198,2026-01-11,2,"Defensive specialist, little scoring"
+332,2,1630541,2025-12-19,2,Needs to improve shooting
+333,9,2544,2026-01-31,7,"Elite scorer, can create his own shot"
+334,3,203935,2026-03-01,2,"Defensive specialist, little scoring"
+335,5,1642885,2025-12-16,1,"Defensive specialist, little scoring"
+336,8,1631096,2026-01-30,4,Reliable spot-up shooter
+337,3,201939,2025-11-16,9,"Elite scorer, can create his own shot"
+338,14,1630534,2026-01-19,1,Limited offensive role
+339,8,1643018,2026-03-18,1,"Defensive specialist, little scoring"
+340,13,1630631,2025-12-27,2,"Defensive specialist, little scoring"
+341,15,1641711,2025-12-31,1,Needs to improve shooting
+342,8,1642278,2026-02-09,2,Needs to improve shooting
+343,7,1631223,2026-03-17,2,Limited offensive role
+344,11,1631096,2025-12-18,4,Solid rotation player
+345,7,1628449,2026-02-27,1,Needs to improve shooting
+346,4,1630572,2025-10-26,4,Reliable spot-up shooter
+347,8,1642502,2025-11-14,1,"Defensive specialist, little scoring"
+348,3,1630573,2026-02-12,3,Needs to improve shooting
+349,8,1642864,2025-12-01,1,Limited offensive role
+350,8,1628973,2025-12-18,8,"Elite scorer, can create his own shot"
+351,7,1629001,2026-01-22,4,Solid rotation player
+352,11,1642851,2026-01-29,4,"Good effort, inconsistent finishing"
+353,4,1626145,2026-02-15,1,"Defensive specialist, little scoring"
+354,9,1628971,2026-01-24,2,"Defensive specialist, little scoring"
+355,14,1630311,2026-02-05,3,"Defensive specialist, little scoring"
+356,6,1641794,2025-12-01,1,"Defensive specialist, little scoring"
+357,9,1630559,2026-03-03,6,Solid rotation player
+358,12,1628449,2026-02-14,1,"Defensive specialist, little scoring"
+359,9,1629216,2025-12-19,2,Needs to improve shooting
+360,7,1631212,2026-01-01,4,"Good effort, inconsistent finishing"
+361,3,202696,2025-11-17,2,Needs to improve shooting
+362,10,1630209,2025-12-17,1,Needs to improve shooting
+363,4,1630182,2026-03-14,1,Needs to improve shooting
+364,7,1642461,2025-12-30,1,Needs to improve shooting
+365,11,1641717,2026-01-17,3,Limited offensive role
+366,15,1629628,2025-12-11,6,"Good effort, inconsistent finishing"
+367,12,1627742,2025-12-09,8,Go-to option late in games
+368,2,1630639,2026-02-19,1,Limited offensive role
+369,12,1631133,2025-12-29,2,Needs to improve shooting
+370,9,1630625,2026-03-16,1,Needs to improve shooting
+371,13,1642266,2025-12-20,1,Limited offensive role
+372,12,1631119,2026-01-29,2,Needs to improve shooting
+373,9,1630540,2026-02-26,5,Solid rotation player
+374,3,1641794,2025-11-05,1,Needs to improve shooting
+375,7,1630611,2025-12-14,3,Limited offensive role
+376,10,1642347,2025-11-06,3,Limited offensive role
+377,3,2544,2026-01-27,6,Solid rotation player
+378,10,1642275,2025-10-25,1,Limited offensive role
+379,4,1642276,2026-01-30,3,Limited offensive role
+380,15,1630182,2025-12-11,1,"Defensive specialist, little scoring"
+381,1,1641764,2026-02-18,3,Limited offensive role
+382,13,1629029,2026-02-07,9,Efficient from all three levels
+383,6,1629632,2026-01-07,4,Solid rotation player
+384,7,1642366,2025-12-10,1,"Defensive specialist, little scoring"
+385,3,1641775,2026-01-28,1,Limited offensive role
+386,8,1629013,2025-10-25,3,"Defensive specialist, little scoring"
+387,15,1641711,2025-10-31,1,"Defensive specialist, little scoring"
+388,4,1642443,2026-03-07,1,Needs to improve shooting
+389,15,1628404,2026-02-15,5,Reliable spot-up shooter
+390,1,2544,2025-11-15,5,Solid rotation player
+391,12,1626162,2025-12-01,3,Limited offensive role
+392,10,1628971,2026-03-19,1,"Defensive specialist, little scoring"
+393,2,1643018,2025-11-18,1,Limited offensive role
+394,7,1642443,2026-02-16,1,Needs to improve shooting
+395,13,1629652,2025-12-20,1,Needs to improve shooting
+396,1,1631248,2025-12-03,1,Needs to improve shooting
+397,13,1641810,2025-11-29,1,Limited offensive role
+398,6,1628467,2026-01-21,1,Limited offensive role
+399,15,1629661,2026-01-21,1,Limited offensive role
+400,9,1631222,2026-02-28,1,Limited offensive role
