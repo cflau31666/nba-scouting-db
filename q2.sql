@@ -11,7 +11,7 @@
 -- Tables: Player, StatLine
 
 set search_path to NBALeague;
-SELECT name, count(*) AS GamesPlayed, ROUND(AVG(points), 2) AS AveragePoints, ROUND(STDDEV(points), 2) AS StandardDeviationOfPoints
+SELECT name AS player_name, count(*) AS games_played, ROUND(AVG(points), 2) AS average_points, ROUND(STDDEV(points), 2) AS points_stddev
 FROM Player JOIN StatLine ON Player.player_id = StatLine.player_id
 WHERE minutes >= 10
 GROUP BY Player.player_id
@@ -21,4 +21,4 @@ HAVING count(*) >= 10 AND STDDEV(points) < 5 AND AVG(points) >
            FROM StatLine
            WHERE minutes >= 10
            )
-ORDER BY StandardDeviationOfPoints;
+ORDER BY points_stddev;
