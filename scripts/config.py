@@ -17,5 +17,5 @@ CLEAN = ROOT / "data" / "clean"
 # Scouting data generator settings
 SEED = 343            # fixed seed so the generated data is the same every run
 NUM_SCOUTS = 15
-NUM_REPORTS = 80
+NUM_REPORTS = 400
 NUM_UNSCOUTED = 20    # players guaranteed to have no reports (needed for q3)
