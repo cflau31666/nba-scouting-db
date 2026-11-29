@@ -13,7 +13,10 @@
 -- Tables: Player, StatLine
 
 SET search_path to NBALeague;
-SELECT name AS player_name, count(*) AS games_played, ROUND(AVG(points), 1) AS average_points, ROUND(STDDEV(points), 1) AS points_stddev
+SELECT name AS player_name,
+       count(*) AS games_played,
+       ROUND(AVG(points), 1) AS average_points,
+       ROUND(STDDEV(points), 1) AS points_stddev
 FROM Player JOIN StatLine ON Player.player_id = StatLine.player_id
 WHERE minutes >= 10
 GROUP BY Player.player_id
