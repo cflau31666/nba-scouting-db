@@ -6,12 +6,14 @@
 -- points under 7. Report each player's name, number of qualifying
 -- games, average points, and standard deviation of points.
 -- Order by standard deviation from lowest to highest.
+-- Statistical results are rounded to one decimal place for display.
+-- Filtering and ordering use unrounded values.
 --
 -- Required feature covered: subquery (average points)
 -- Tables: Player, StatLine
 
-set search_path to NBALeague;
-SELECT name AS player_name, count(*) AS games_played, ROUND(AVG(points), 2) AS average_points, ROUND(STDDEV(points), 2) AS points_stddev
+SET search_path to NBALeague;
+SELECT name AS player_name, count(*) AS games_played, ROUND(AVG(points), 1) AS average_points, ROUND(STDDEV(points), 1) AS points_stddev
 FROM Player JOIN StatLine ON Player.player_id = StatLine.player_id
 WHERE minutes >= 10
 GROUP BY Player.player_id
@@ -21,4 +23,4 @@ HAVING count(*) >= 10 AND STDDEV(points) < 7 AND AVG(points) >
            FROM StatLine
            WHERE minutes >= 10
            )
-ORDER BY points_stddev;
+ORDER BY STDDEV(points) ASC;
