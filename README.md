@@ -4,6 +4,7 @@ A PostgreSQL database that combines real 2025-26 NBA game data with scouting
 reports, built to answer one question: **which players should we scout next?**
 
 **Built with:** PostgreSQL · SQL · Python · pandas · nba_api
+
 **Authors:** Cheuk Fung Lau, Ashir Ahmed
 
 ## Why we built this
